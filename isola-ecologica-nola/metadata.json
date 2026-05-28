@@ -1,0 +1,6 @@
+{
+  "name": "Isola Ecologica Nola",
+  "description": "Portale informativo del Centro di Raccolta Comunale e dei servizi di igiene urbana del Comune di Nola, gestiti da Velia Ambiente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
